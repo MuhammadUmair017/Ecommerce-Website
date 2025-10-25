@@ -1,0 +1,20 @@
+ .cart-item-image {
+            width: 80px;
+            height: 80px;
+            object-fit: contain;
+        }
+        .quantity-controls {
+            display: flex;
+            align-items: center;
+        }
+        .quantity-btn {
+            width: 30px;
+            height: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .empty-cart {
+            text-align: center;
+            padding: 50px 0;
+        }
